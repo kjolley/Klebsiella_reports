@@ -249,14 +249,14 @@
   	END;
   END;
   
-  high_risk_clone_sls = ['SL258','SL14','SL15','SL37','SL307','SL101','SL147'];
+  high_risk_clone_sls = ['SL258','SL14','SL15','SL37','SL307','SL101','SL147','SL17'];
   hr_clone_summary = '';
   FOREACH sl IN lincodes.sublineage;
-  	IF sl == 'SL147';
+  	IF sl == 'SL17';
   		high_risk_cgs = ['CG16','CG17'];
   		FOREACH cg IN lincodes.clonal_group;
   			IF high_risk_cgs.grep('^' _ cg _ '$').size;
-  				hr_clone_summary = ' SL147/' _ cg _ ' has been identified as a high risk multidrug resistant <i>K. pneumoniae</i> clone.';
+  				hr_clone_summary = ' SL17/' _ cg _ ' has been identified as a high risk multidrug resistant <i>K. pneumoniae</i> clone.';
   				BREAK;
   			END;
   		END;
