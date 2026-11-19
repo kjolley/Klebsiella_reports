@@ -202,8 +202,7 @@
    cluster_summary = cluster_summary _ ' identified with the same LINcode prefix '
    _ '<a href="https://bigsdb.pasteur.fr/cgi-bin/bigsdb/bigsdb.pl?db=pubmlst_klebsiella_isolates&page=query&designation_field1=lin_18&designation_operator1=starts%20with&designation_value1='
    _ lincodes.clusters.8.prefix _ '&submit=1">' _ lincodes.clusters.8.prefix _ '</a> '
-   _ '(representing the 2 core genome MLST distance threshold) in the database. This threshold corresponds '
-   _ 'to approximately 20 SNPs on average.</p>';
+   _ '(representing the 2 core genome MLST distance threshold) in the database.</p>';
    
    lincode_clusters = '';
    IF lincodes.clusters.8.similar;
