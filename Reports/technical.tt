@@ -38,7 +38,7 @@
   
     <div class="summary-box organism list">
 		<item><label>Organism</label><value>[% species_format.$species || species %]. 
-		<em>Species match: [% Kleb.species_match %]</em></value></item>
+		Species match: [% Kleb.species_match %]</value></item>
     </div>
     
     <div class="content amr">
